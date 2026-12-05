@@ -2284,3 +2284,24 @@
 2026-12-04 11:09:59,915 - INFO - ── No new share data. Will retry on the next run.
 2026-12-04 11:10:08,959 - INFO - ── XLSX: wrote /home/runner/work/Ghana-Stock-Exchange-/Ghana-Stock-Exchange-/GSE_Data.xlsx (Data: 65582 rows, Gse index: 839 rows, Index per company: 351 rows)
 2026-12-04 11:10:08,960 - INFO - ✓ Finished
+2026-12-05 03:43:41,594 - INFO - ══════════════════════════════════════
+2026-12-05 03:43:41,594 - INFO - GSE Scraper started at 2026-12-05 03:43:41.594856+00:00
+2026-12-05 03:43:41,594 - INFO - ══════════════════════════════════════
+2026-12-05 03:43:41,663 - INFO - ── INDEX: Discovering table …
+2026-12-05 03:43:42,803 - INFO - ── INDEX: table_id=47  columns=['wdt_ID', 'Day', 'Date', 'Volume', 'GSE Composite Index(GSE-CI)', 'Market Capitalization GH¢ million', 'Financial Stock Index']
+2026-12-05 03:43:43,299 - INFO - ── INDEX: fetched 10 / 843
+2026-12-05 03:43:43,303 - INFO - ── INDEX: 10 clean rows (2026-11-20 → 2026-12-03)
+2026-12-05 03:43:43,310 - INFO - ── INDEX: saved 839 rows (2023-07-17 → 2026-12-03)
+2026-12-05 03:43:43,594 - INFO - ── LOAD: 65582 existing share rows, last date 2026-12-03
+2026-12-05 03:43:43,594 - INFO - ── SCRAPE: Starting browser for 1 trading day(s)...
+2026-12-05 03:44:01,327 - INFO - ── SCRAPE: Fetching shares for 04/12/2026
+2026-12-05 03:44:24,031 - INFO - ── SCRAPE: Selected 'All' entries per page
+2026-12-05 03:44:24,079 - INFO - ── SCRAPE: Download initiated...
+2026-12-05 03:44:26,080 - INFO - ── SCRAPE: Download confirmed (315 bytes)
+2026-12-05 03:44:26,140 - INFO - ── SCRAPE: Browser closed
+2026-12-05 03:44:26,140 - INFO - ── CLEAN: Cleaning downloaded file...
+2026-12-05 03:44:26,141 - INFO - ── CLEAN: Downloaded file has no rows.
+2026-12-05 03:44:26,142 - INFO - ── 2026-12-04: no share data published (holiday, or not uploaded yet).
+2026-12-05 03:44:26,142 - INFO - ── No new share data. Will retry on the next run.
+2026-12-05 03:44:35,161 - INFO - ── XLSX: wrote /home/runner/work/Ghana-Stock-Exchange-/Ghana-Stock-Exchange-/GSE_Data.xlsx (Data: 65582 rows, Gse index: 839 rows, Index per company: 351 rows)
+2026-12-05 03:44:35,162 - INFO - ✓ Finished
