@@ -2305,3 +2305,37 @@
 2026-12-05 03:44:26,142 - INFO - ── No new share data. Will retry on the next run.
 2026-12-05 03:44:35,161 - INFO - ── XLSX: wrote /home/runner/work/Ghana-Stock-Exchange-/Ghana-Stock-Exchange-/GSE_Data.xlsx (Data: 65582 rows, Gse index: 839 rows, Index per company: 351 rows)
 2026-12-05 03:44:35,162 - INFO - ✓ Finished
+2026-12-08 07:47:45,427 - INFO - ══════════════════════════════════════
+2026-12-08 07:47:45,427 - INFO - GSE Scraper started at 2026-12-08 07:47:45.427763+00:00
+2026-12-08 07:47:45,427 - INFO - ══════════════════════════════════════
+2026-12-08 07:47:45,448 - INFO - ── INDEX: Discovering table …
+2026-12-08 07:47:47,296 - INFO - ── INDEX: table_id=47  columns=['wdt_ID', 'Day', 'Date', 'Volume', 'GSE Composite Index(GSE-CI)', 'Market Capitalization GH¢ million', 'Financial Stock Index']
+2026-12-08 07:47:47,928 - INFO - ── INDEX: fetched 10 / 844
+2026-12-08 07:47:47,934 - INFO - ── INDEX: 10 clean rows (2026-11-23 → 2026-12-07)
+2026-12-08 07:47:47,944 - INFO - ── INDEX: saved 840 rows (2023-07-17 → 2026-12-07)
+2026-12-08 07:47:48,346 - INFO - ── LOAD: 65582 existing share rows, last date 2026-12-03
+2026-12-08 07:47:48,346 - INFO - ── SCRAPE: Starting browser for 3 trading day(s)...
+2026-12-08 07:47:56,343 - INFO - ── SCRAPE: Fetching shares for 04/12/2026
+2026-12-08 07:48:20,391 - INFO - ── SCRAPE: Selected 'All' entries per page
+2026-12-08 07:48:20,461 - INFO - ── SCRAPE: Download initiated...
+2026-12-08 07:48:22,462 - INFO - ── SCRAPE: Download confirmed (315 bytes)
+2026-12-08 07:48:22,462 - INFO - ── SCRAPE: Fetching shares for 07/12/2026
+2026-12-08 07:48:44,343 - INFO - ── SCRAPE: Selected 'All' entries per page
+2026-12-08 07:48:44,411 - INFO - ── SCRAPE: Download initiated...
+2026-12-08 07:48:46,411 - INFO - ── SCRAPE: Download confirmed (4306 bytes)
+2026-12-08 07:48:46,411 - INFO - ── SCRAPE: Fetching shares for 08/12/2026
+2026-12-08 07:49:08,211 - INFO - ── SCRAPE: Selected 'All' entries per page
+2026-12-08 07:49:08,275 - INFO - ── SCRAPE: Download initiated...
+2026-12-08 07:49:10,276 - INFO - ── SCRAPE: Download confirmed (315 bytes)
+2026-12-08 07:49:10,363 - INFO - ── SCRAPE: Browser closed
+2026-12-08 07:49:10,365 - INFO - ── CLEAN: Cleaning downloaded file...
+2026-12-08 07:49:10,366 - INFO - ── CLEAN: Downloaded file has no rows.
+2026-12-08 07:49:10,367 - INFO - ── 2026-12-04: no share data published (holiday, or not uploaded yet).
+2026-12-08 07:49:10,367 - INFO - ── CLEAN: Cleaning downloaded file...
+2026-12-08 07:49:10,380 - INFO - ── CLEAN: 40 rows cleaned
+2026-12-08 07:49:10,380 - INFO - ── CLEAN: Cleaning downloaded file...
+2026-12-08 07:49:10,382 - INFO - ── CLEAN: Downloaded file has no rows.
+2026-12-08 07:49:10,383 - INFO - ── 2026-12-08: no share data published (holiday, or not uploaded yet).
+2026-12-08 07:49:10,811 - INFO - ── APPEND: 40 new share rows for 1 day(s): 2026-12-07
+2026-12-08 07:49:22,582 - INFO - ── XLSX: wrote /home/runner/work/Ghana-Stock-Exchange-/Ghana-Stock-Exchange-/GSE_Data.xlsx (Data: 65622 rows, Gse index: 840 rows, Index per company: 390 rows)
+2026-12-08 07:49:22,583 - INFO - ✓ Finished
