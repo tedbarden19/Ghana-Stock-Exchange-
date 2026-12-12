@@ -2420,3 +2420,23 @@
 2026-12-11 11:40:34,110 - INFO - ── APPEND: 40 new share rows for 1 day(s): 2026-12-10
 2026-12-11 11:40:44,529 - INFO - ── XLSX: wrote /home/runner/work/Ghana-Stock-Exchange-/Ghana-Stock-Exchange-/GSE_Data.xlsx (Data: 65742 rows, Gse index: 843 rows, Index per company: 507 rows)
 2026-12-11 11:40:44,530 - INFO - ✓ Finished
+2026-12-12 11:54:47,241 - INFO - ══════════════════════════════════════
+2026-12-12 11:54:47,241 - INFO - GSE Scraper started at 2026-12-12 11:54:47.241823+00:00
+2026-12-12 11:54:47,241 - INFO - ══════════════════════════════════════
+2026-12-12 11:54:47,291 - INFO - ── INDEX: Discovering table …
+2026-12-12 11:54:48,217 - INFO - ── INDEX: table_id=47  columns=['wdt_ID', 'Day', 'Date', 'Volume', 'GSE Composite Index(GSE-CI)', 'Market Capitalization GH¢ million', 'Financial Stock Index']
+2026-12-12 11:54:48,713 - INFO - ── INDEX: fetched 10 / 848
+2026-12-12 11:54:48,717 - INFO - ── INDEX: 10 clean rows (2026-11-27 → 2026-12-11)
+2026-12-12 11:54:48,724 - INFO - ── INDEX: saved 844 rows (2023-07-17 → 2026-12-11)
+2026-12-12 11:54:49,017 - INFO - ── LOAD: 65742 existing share rows, last date 2026-12-10
+2026-12-12 11:54:49,017 - INFO - ── SCRAPE: Starting browser for 1 trading day(s)...
+2026-12-12 11:55:05,635 - INFO - ── SCRAPE: Fetching shares for 11/12/2026
+2026-12-12 11:55:28,297 - INFO - ── SCRAPE: Selected 'All' entries per page
+2026-12-12 11:55:28,353 - INFO - ── SCRAPE: Download initiated...
+2026-12-12 11:55:30,354 - INFO - ── SCRAPE: Download confirmed (4309 bytes)
+2026-12-12 11:55:30,414 - INFO - ── SCRAPE: Browser closed
+2026-12-12 11:55:30,414 - INFO - ── CLEAN: Cleaning downloaded file...
+2026-12-12 11:55:30,421 - INFO - ── CLEAN: 40 rows cleaned
+2026-12-12 11:55:30,730 - INFO - ── APPEND: 40 new share rows for 1 day(s): 2026-12-11
+2026-12-12 11:55:39,816 - INFO - ── XLSX: wrote /home/runner/work/Ghana-Stock-Exchange-/Ghana-Stock-Exchange-/GSE_Data.xlsx (Data: 65782 rows, Gse index: 844 rows, Index per company: 546 rows)
+2026-12-12 11:55:39,817 - INFO - ✓ Finished
