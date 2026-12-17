@@ -2487,3 +2487,60 @@
 2026-12-16 09:55:56,588 - INFO - ── No new share data. Will retry on the next run.
 2026-12-16 09:56:05,677 - INFO - ── XLSX: wrote /home/runner/work/Ghana-Stock-Exchange-/Ghana-Stock-Exchange-/GSE_Data.xlsx (Data: 65861 rows, Gse index: 846 rows, Index per company: 624 rows)
 2026-12-16 09:56:05,678 - INFO - ✓ Finished
+2026-12-17 02:38:32,008 - INFO - ══════════════════════════════════════
+2026-12-17 02:38:32,008 - INFO - GSE Scraper started at 2026-12-17 02:38:32.008478+00:00
+2026-12-17 02:38:32,008 - INFO - ══════════════════════════════════════
+2026-12-17 02:38:32,027 - INFO - ── INDEX: Discovering table …
+2026-12-17 02:38:32,645 - ERROR - ── INDEX ERROR: 403 Client Error: Forbidden for url: https://gse.com.gh/trading-and-data/
+2026-12-17 02:38:33,031 - INFO - ── LOAD: 65861 existing share rows, last date 2026-12-15
+2026-12-17 02:38:33,031 - INFO - ── SCRAPE: Starting browser for 2 trading day(s)...
+2026-12-17 02:38:44,571 - INFO - ── SCRAPE: Fetching shares for 16/12/2026
+2026-12-17 02:39:17,549 - ERROR - ── SCRAPE ERROR: Message: 
+Stacktrace:
+#0 0x5afec7d0d08a <unknown>
+#1 0x5afec7500935 <unknown>
+#2 0x5afec7541dd1 <unknown>
+#3 0x5afec7541fc1 <unknown>
+#4 0x5afec7580464 <unknown>
+#5 0x5afec757eae3 <unknown>
+#6 0x5afec757e3f1 <unknown>
+#7 0x5afec7538c27 <unknown>
+#8 0x5afec7537f3e <unknown>
+#9 0x5afec7538a11 <unknown>
+#10 0x5afec7ccea3c <unknown>
+#11 0x5afec7ccd27b <unknown>
+#12 0x5afec7cb7f25 <unknown>
+#13 0x5afec7ccdeaa <unknown>
+#14 0x5afec7ca03e9 <unknown>
+#15 0x5afec7cf6758 <unknown>
+#16 0x5afec7cf68f5 <unknown>
+#17 0x5afec7d0b922 <unknown>
+#18 0x739f934abdeb <unknown>
+#19 0x739f9353f4dc <unknown>
+
+2026-12-17 02:39:17,696 - INFO - ── SCRAPE: Browser closed
+2026-12-17 02:39:17,697 - INFO - ── No new share data. Will retry on the next run.
+2026-12-17 02:39:29,560 - INFO - ── XLSX: wrote /home/runner/work/Ghana-Stock-Exchange-/Ghana-Stock-Exchange-/GSE_Data.xlsx (Data: 65861 rows, Gse index: 846 rows, Index per company: 624 rows)
+2026-12-17 02:39:29,561 - ERROR - ✗ Fatal error: Message: 
+Stacktrace:
+#0 0x5afec7d0d08a <unknown>
+#1 0x5afec7500935 <unknown>
+#2 0x5afec7541dd1 <unknown>
+#3 0x5afec7541fc1 <unknown>
+#4 0x5afec7580464 <unknown>
+#5 0x5afec757eae3 <unknown>
+#6 0x5afec757e3f1 <unknown>
+#7 0x5afec7538c27 <unknown>
+#8 0x5afec7537f3e <unknown>
+#9 0x5afec7538a11 <unknown>
+#10 0x5afec7ccea3c <unknown>
+#11 0x5afec7ccd27b <unknown>
+#12 0x5afec7cb7f25 <unknown>
+#13 0x5afec7ccdeaa <unknown>
+#14 0x5afec7ca03e9 <unknown>
+#15 0x5afec7cf6758 <unknown>
+#16 0x5afec7cf68f5 <unknown>
+#17 0x5afec7d0b922 <unknown>
+#18 0x739f934abdeb <unknown>
+#19 0x739f9353f4dc <unknown>
+
