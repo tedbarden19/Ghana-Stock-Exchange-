@@ -2886,3 +2886,60 @@ Stacktrace:
 #18 0x7f844d8abf2b <unknown>
 #19 0x7f844d93f65c <unknown>
 
+2026-12-26 02:29:31,435 - INFO - ══════════════════════════════════════
+2026-12-26 02:29:31,435 - INFO - GSE Scraper started at 2026-12-26 02:29:31.435423+00:00
+2026-12-26 02:29:31,435 - INFO - ══════════════════════════════════════
+2026-12-26 02:29:31,459 - INFO - ── INDEX: Discovering table …
+2026-12-26 02:29:31,883 - ERROR - ── INDEX ERROR: 403 Client Error: Forbidden for url: https://gse.com.gh/trading-and-data/
+2026-12-26 02:29:32,273 - INFO - ── LOAD: 65861 existing share rows, last date 2026-12-15
+2026-12-26 02:29:32,274 - INFO - ── SCRAPE: Starting browser for 8 trading day(s)...
+2026-12-26 02:29:35,978 - INFO - ── SCRAPE: Fetching shares for 16/12/2026
+2026-12-26 02:30:06,819 - ERROR - ── SCRAPE ERROR: Message: 
+Stacktrace:
+#0 0x5632e8054eca <unknown>
+#1 0x5632e785a275 <unknown>
+#2 0x5632e789c891 <unknown>
+#3 0x5632e789ca91 <unknown>
+#4 0x5632e78d9bc4 <unknown>
+#5 0x5632e78d8233 <unknown>
+#6 0x5632e78d7a49 <unknown>
+#7 0x5632e7893617 <unknown>
+#8 0x5632e789292f <unknown>
+#9 0x5632e7893401 <unknown>
+#10 0x5632e800f28c <unknown>
+#11 0x5632e801740b <unknown>
+#12 0x5632e80005e5 <unknown>
+#13 0x5632e801803e <unknown>
+#14 0x5632e7fe8389 <unknown>
+#15 0x5632e803f5a8 <unknown>
+#16 0x5632e803f749 <unknown>
+#17 0x5632e8053562 <unknown>
+#18 0x7f643aaabf2b <unknown>
+#19 0x7f643ab3f65c <unknown>
+
+2026-12-26 02:30:06,931 - INFO - ── SCRAPE: Browser closed
+2026-12-26 02:30:06,931 - INFO - ── No new share data. Will retry on the next run.
+2026-12-26 02:30:19,126 - INFO - ── XLSX: wrote /home/runner/work/Ghana-Stock-Exchange-/Ghana-Stock-Exchange-/GSE_Data.xlsx (Data: 65861 rows, Gse index: 846 rows, Index per company: 624 rows)
+2026-12-26 02:30:19,126 - ERROR - ✗ Fatal error: Message: 
+Stacktrace:
+#0 0x5632e8054eca <unknown>
+#1 0x5632e785a275 <unknown>
+#2 0x5632e789c891 <unknown>
+#3 0x5632e789ca91 <unknown>
+#4 0x5632e78d9bc4 <unknown>
+#5 0x5632e78d8233 <unknown>
+#6 0x5632e78d7a49 <unknown>
+#7 0x5632e7893617 <unknown>
+#8 0x5632e789292f <unknown>
+#9 0x5632e7893401 <unknown>
+#10 0x5632e800f28c <unknown>
+#11 0x5632e801740b <unknown>
+#12 0x5632e80005e5 <unknown>
+#13 0x5632e801803e <unknown>
+#14 0x5632e7fe8389 <unknown>
+#15 0x5632e803f5a8 <unknown>
+#16 0x5632e803f749 <unknown>
+#17 0x5632e8053562 <unknown>
+#18 0x7f643aaabf2b <unknown>
+#19 0x7f643ab3f65c <unknown>
+
